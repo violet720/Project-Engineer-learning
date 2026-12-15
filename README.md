@@ -30,7 +30,7 @@
 | 系統與報表工具 | Excel 樞紐分析、Agile PLM、SAP、MRO、Visio、PowerPoint |
 | 溝通及工作能力 | 多工處理、問題回報、跨部門與跨廠區協調、英文料況報告 |
 
-BTO（Build to Order）與 CTO（Configure to Order）先從訂單與產品配置的概念學起。PO/WO 分別指採購單與工單；waiver 的適用情境及權責依企業規定。CR、RCO、MRO 在該職務中的具體定義及系統操作方式列為面試待確認事項，不自行假定內部流程。職缺另列 TOEIC 650+，納入英文準備項目，不代表目前已取得該成績。
+BTO（Build to Order）與 CTO（Configure to Order）先從訂單與產品配置的概念學起。PO/WO 分別指採購單與工單；waiver 的適用情境及權責依企業規定。CR、RCO、MRO 在該職務中的具體定義及系統操作方式列為面試待確認事項，不自行假定內部流程。
 
 ## 學習路線
 
