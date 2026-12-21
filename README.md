@@ -38,7 +38,17 @@
 
 ## Workflow 入門
 
-[Excel BOM 比對自動化](automation/README.md)：使用 Python 比對兩份模擬 CSV，透過 GitHub Actions 產生異常報表。這是 AI 協助建立的延伸練習，待自行執行驗證，不影響已完成的 Excel 實作。
+[Excel BOM 比對自動化](automation/README.md)：使用 Python 比對兩份模擬 CSV，透過 GitHub Actions 產生異常報表。這是 AI 協助建立的延伸練習，已親自執行及修改資料，兩次統計摘要驗證通過（50% → 75%）。
+
+```mermaid
+flowchart LR
+    A[CSV 物料資料] --> B[GitHub Actions]
+    B --> C[Python 比對]
+    C --> D[異常報表]
+    D --> E[人工核對]
+```
+
+[查看 Workflow 測試紀錄](automation/測試紀錄.md)
 
 ## 面試準備
 
