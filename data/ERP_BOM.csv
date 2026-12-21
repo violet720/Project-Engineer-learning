@@ -2,4 +2,4 @@ part_id,name,quantity,revision
 CPU-001,處理器,2,A01
 PSU-001,電源供應器,2,B01
 MB-001,主機板,1,A02
-RAM-001,記憶體,4,A01
+RAM-001,記憶體,8,A01
