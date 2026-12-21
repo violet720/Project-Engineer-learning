@@ -36,6 +36,10 @@
 
 [查看 BOM 樞紐分析結果（CSV）](reports/BOM-pivot-result.csv)
 
+## Workflow 入門
+
+[Excel BOM 比對自動化](automation/README.md)：使用 Python 比對兩份模擬 CSV，透過 GitHub Actions 產生異常報表。這是 AI 協助建立的延伸練習，待自行執行驗證，不影響已完成的 Excel 實作。
+
 ## 面試準備
 
 | 文件 | 用途 |
