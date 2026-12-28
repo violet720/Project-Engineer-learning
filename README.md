@@ -88,6 +88,14 @@ flowchart LR
 | [STAR 回答模板](interview/STAR-回答模板.md) | 用真實經歷說明情境、任務、行動與結果 |
 | [PJE 面試速查表](interview/PJE-面試速查表.md) | 面試前複習名詞、公式與情境判斷 |
 
+## 理論與實務連結｜Requirement Translator
+
+原始研究計畫關注高科技製造業的跨專業知識轉譯；這次 PJE 學習則讓我進一步理解需求落地時的物料、供應商、採購與時程限制。兩者透過 NPI 備料模擬案例相互連結，探索從需求釐清到跨部門執行條件確認的過程。
+
+[Requirement Translator｜需求轉譯器](https://github.com/violet720/Requirement-Translator) · [NPI 整合案例](https://github.com/violet720/Requirement-Translator/blob/main/case-studies/NPI-Manufacturing.md)
+
+此連結為自主學習及研究原型的延伸，非正式企業實作或已驗證研究成果。
+
 ## Learning Outcomes｜學習成果與反思
 
 起初，我對 PJE 的認識主要來自職缺說明與自主查詢，透過 ERP、BOM、MRP、ECN 與 NPI 等知識及 Excel 實作，逐步建立對製造業流程的理解。第一次面試後，透過 Leader 更詳細的介紹後，我發現備料並非單純計算物料需求，而是需要處理供應商、採購、交期及跨部門協作等問題。
