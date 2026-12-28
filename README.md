@@ -41,7 +41,7 @@
 
 ## PJE 跨部門協作示意圖
 
-<p align="center"><img src="assets/pje-cross-functional.svg" width="680" alt="PJE 跨部門協作示意圖" /></p>
+<p align="center"><img src="assets/PJE%E8%B7%A8%E9%83%A8%E9%96%80%E7%A4%BA%E6%84%8F%E5%9C%96.png" width="680" alt="PJE 跨部門協作示意圖" /></p>
 
 ## 從自主學習到第一線工作理解
 
